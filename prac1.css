@@ -1,0 +1,162 @@
+
+.person{
+    height: 300px;
+    width: 200px;
+    border: 3px solid black;
+    margin: 10px;
+    border-radius: 10px 10px 0 0;
+    background-color: bisque;
+    display: inline-block;
+}
+
+img{
+    width: 80%;
+    border-radius:5px 5px 0 0;
+    
+}
+.person:hover{
+    background-color: aquamarine;
+    box-shadow: 5px 5px 6px black;
+}
+
+
+
+.main {
+    background-color: rgb(76, 74, 148);
+    height: 500px;
+    width: 500px;
+    border: 3px solid black;
+    margin: 100px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.smile {
+    height: 300px;
+    width: 300px;
+    background-color: yellow;
+    border: 3px solid black; 
+    border-radius: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+  
+.eye {
+    margin-top: 60px;
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.mouth {
+    background-color: brown;
+    height: 50px;
+    width: 200px;
+    border-radius: 0 0 50px 50px;
+    position: absolute;
+    top: 700px;
+    left: 260px;
+}
+
+
+h1{
+    color: rgb(21, 39, 242) ;
+    
+    font-family: Courier New , Courier, monospace;
+    font-size: 50px;
+}
+
+.but1{
+    
+    background-color: aqua;
+    color: black;
+    border: 2px solid black;
+    
+}
+
+
+button{
+    color: aliceblue;
+    background-color: black;
+}
+button:active{
+    box-shadow: 2px 5px 8px gold;
+}
+
+#q11{
+    height: 600px;
+    width: 600px;
+    border: 3px solid blue;
+    border-radius: 5%;
+
+
+}
+.xyz{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    
+}
+.abc{
+    background-color: rgb(84, 82, 82);
+    height: 180px;
+    width: 180px;
+    border-radius: 5%;
+    margin: 10px 5px 10px 5px;
+    text-align: center;
+    font-size: 150px;
+}
+
+#nav{
+    background-color: rgb(203, 89, 89);
+    border: 2px solid black;
+    border-radius: 5px;
+    height: 20px;
+
+}
+a{
+    gap: 10px;
+    margin-bottom: 5px;
+    text-decoration: none;
+}
+
+#navid{
+    height: 80vh;
+    width: 80vw;
+    display: grid;
+    grid-template-rows: repeat(12,1fr);
+    grid-template-columns: repeat(12,1fr);
+    
+}
+#navid  div{
+    background-color: palevioletred;
+    font-size: 1.3rem;
+    border: 3px solid whitesmoke;
+}
+#nav1{
+    grid-column: 1/span 12;
+}
+#nav2{
+    grid-row: 2/span10;
+    grid-column: 1/span 2;
+}
+#nav3{
+    grid-row: 2/span 4;
+    grid-column: 3/span 10;
+}
+#nav4{
+    grid-row: 3/span10;
+    grid-column: 3/span 10;
+}
+#nav5{
+    grid-row: 2/span10;
+    grid-column: 10/span 12;
+}
+#nav6{
+    
+    grid-column: 1/span 12;
+}
