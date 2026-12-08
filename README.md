@@ -1,6 +1,6 @@
-# HTML & CSS Practice 🚀
+# HTML & CSS Practice 
 
-Hi! 👋 Welcome to my HTML and CSS practice repository.
+Hi!  Welcome to my HTML and CSS practice repository.
 
 ## About
 This repository contains my frontend development practice work as I learn and improve my web development skills.
@@ -18,4 +18,3 @@ This repository contains my frontend development practice work as I learn and im
 ## Goal
 To improve my frontend development skills through consistent practice and hands-on projects.
 
-**Learning, Building & Growing! 🌱**
